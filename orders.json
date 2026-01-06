@@ -1,0 +1,191 @@
+[
+    {
+        "order_id": "20251218155423",
+        "date": "2025-12-18 15:54:23",
+        "items": [
+            {
+                "barcode": "301000044997",
+                "name": "Silver Card",
+                "amount": 10,
+                "price": 500000.0,
+                "total": 5000000.0
+            },
+            {
+                "barcode": "34802403241",
+                "name": "Nguy\u1ec5n Vi\u1ec7t Anh Khoa",
+                "amount": 10,
+                "price": 1000000.0,
+                "total": 10000000.0
+            }
+        ],
+        "total": 15000000.0
+    },
+    {
+        "order_id": "20251218163811",
+        "date": "2025-12-18 16:38:11",
+        "items": [
+            {
+                "barcode": "301000044997",
+                "name": "Silver Card",
+                "amount": 10,
+                "price": 500000.0,
+                "total": 5000000.0
+            },
+            {
+                "barcode": "8934588543555",
+                "name": "Chai N\u01b0\u1edbc",
+                "amount": 10,
+                "price": 10000.0,
+                "total": 100000.0
+            }
+        ],
+        "total": 5100000.0
+    },
+    {
+        "order_id": "20251223101539",
+        "date": "2025-12-23 10:15:39",
+        "items": [
+            {
+                "barcode": "301000044997",
+                "name": "Silver Card",
+                "amount": 1,
+                "price": 500000.0,
+                "total": 500000.0
+            },
+            {
+                "barcode": "34802403241",
+                "name": "Nguy\u1ec5n Vi\u1ec7t Anh Khoa",
+                "amount": 1,
+                "price": 500000.0,
+                "total": 500000.0
+            },
+            {
+                "barcode": "8934588543555",
+                "name": "Chai N\u01b0\u1edbc",
+                "amount": 1,
+                "price": 10000.0,
+                "total": 10000.0
+            }
+        ],
+        "total": 1010000.0
+    },
+    {
+        "order_id": "20251223101927",
+        "date": "2025-12-23 10:19:27",
+        "items": [
+            {
+                "barcode": "8935049510024",
+                "name": "Nutri Boost",
+                "amount": 10,
+                "price": 12000.0,
+                "total": 120000.0
+            }
+        ],
+        "total": 120000.0
+    },
+    {
+        "order_id": "20251223104655",
+        "date": "2025-12-23 10:46:55",
+        "items": [
+            {
+                "barcode": "8935049510024",
+                "name": "Nutri Boost",
+                "amount": 20,
+                "price": 12000.0,
+                "total": 240000.0
+            },
+            {
+                "barcode": "8934588543555",
+                "name": "Chai N\u01b0\u1edbc",
+                "amount": 20,
+                "price": 10000.0,
+                "total": 200000.0
+            }
+        ],
+        "total": 440000.0
+    },
+    {
+        "order_id": "20251223105610",
+        "date": "2025-12-23 10:56:10",
+        "items": [
+            {
+                "barcode": "8935049510024",
+                "name": "Nutri Boost",
+                "amount": 30,
+                "price": 12000.0,
+                "total": 360000.0
+            },
+            {
+                "barcode": "8934588543555",
+                "name": "Chai N\u01b0\u1edbc",
+                "amount": 30,
+                "price": 10000.0,
+                "total": 300000.0
+            },
+            {
+                "barcode": "301000044997",
+                "name": "Silver Card",
+                "amount": 30,
+                "price": 500000.0,
+                "total": 15000000.0
+            }
+        ],
+        "total": 15660000.0
+    },
+    {
+        "order_id": "20251223110310",
+        "date": "2025-12-23 11:03:10",
+        "items": [
+            {
+                "barcode": "34802403241",
+                "name": "Nguy\u1ec5n Vi\u1ec7t Anh Khoa",
+                "amount": 499,
+                "price": 500000.0,
+                "total": 249500000.0
+            }
+        ],
+        "total": 249500000.0
+    },
+    {
+        "order_id": "20251223110456",
+        "date": "2025-12-23 11:04:56",
+        "items": [
+            {
+                "barcode": "301000044997",
+                "name": "Silver Card",
+                "amount": 250,
+                "price": 500000.0,
+                "total": 125000000.0
+            }
+        ],
+        "total": 125000000.0
+    },
+    {
+        "order_id": "20251223110544",
+        "date": "2025-12-23 11:05:44",
+        "items": [
+            {
+                "barcode": "8935049510024",
+                "name": "Nutri Boost",
+                "amount": 435,
+                "price": 12000.0,
+                "total": 5220000.0
+            }
+        ],
+        "total": 5220000.0
+    },
+    {
+        "order_id": "20251223153030",
+        "date": "2025-12-23 15:30:30",
+        "items": [
+            {
+                "code": "8935049510024",
+                "name": "Nutri Boost",
+                "amount": 9,
+                "price": 12000.0,
+                "total": 108000.0
+            }
+        ],
+        "total": 108000.0
+    }
+]

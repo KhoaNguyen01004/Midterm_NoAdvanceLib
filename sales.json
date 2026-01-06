@@ -1,0 +1,183 @@
+[
+    {
+        "barcode": "9786048913441",
+        "name": "T\u1ea1i Sao Ch\u00fang Ta Chia Tay?",
+        "amount": 20,
+        "total": 1700000.0,
+        "date": "2025-12-18 02:21:15"
+    },
+    {
+        "barcode": "34802403241",
+        "name": "Nguy\u1ec5n Vi\u1ec7t Anh Khoa",
+        "amount": 5,
+        "total": 5000000.0,
+        "date": "2025-12-18 13:44:38"
+    },
+    {
+        "barcode": "301000044997",
+        "name": "Silver Card",
+        "amount": 5,
+        "total": 2500000.0,
+        "date": "2025-12-18 13:45:46"
+    },
+    {
+        "barcode": "8934588543555",
+        "name": "Chai N\u01b0\u1edbc",
+        "amount": 10,
+        "cost": 5000.0,
+        "total": 100000.0,
+        "date": "2025-12-18 14:34:55"
+    },
+    {
+        "barcode": "34802403241",
+        "name": "Nguy\u1ec5n Vi\u1ec7t Anh Khoa",
+        "amount": 20,
+        "cost": 500000.0,
+        "total": 20000000.0,
+        "date": "2025-12-18 15:49:24"
+    },
+    {
+        "barcode": "301000044997",
+        "name": "Silver Card",
+        "amount": 10,
+        "cost": 100000.0,
+        "total": 5000000.0,
+        "date": "2025-12-18 15:49:24"
+    },
+    {
+        "barcode": "301000044997",
+        "name": "Silver Card",
+        "amount": 10,
+        "cost": 100000.0,
+        "total": 5000000.0,
+        "date": "2025-12-18 15:54:23"
+    },
+    {
+        "barcode": "34802403241",
+        "name": "Nguy\u1ec5n Vi\u1ec7t Anh Khoa",
+        "amount": 10,
+        "cost": 500000.0,
+        "total": 10000000.0,
+        "date": "2025-12-18 15:54:23"
+    },
+    {
+        "barcode": "301000044997",
+        "name": "Silver Card",
+        "amount": 10,
+        "cost": 100000.0,
+        "total": 5000000.0,
+        "date": "2025-12-18 16:38:11"
+    },
+    {
+        "barcode": "8934588543555",
+        "name": "Chai N\u01b0\u1edbc",
+        "amount": 10,
+        "cost": 7.0,
+        "total": 100000.0,
+        "date": "2025-12-18 16:38:11"
+    },
+    {
+        "barcode": "301000044997",
+        "name": "Silver Card",
+        "amount": 1,
+        "cost": 100000.0,
+        "total": 500000.0,
+        "date": "2025-12-23 10:15:39"
+    },
+    {
+        "barcode": "34802403241",
+        "name": "Nguy\u1ec5n Vi\u1ec7t Anh Khoa",
+        "amount": 1,
+        "cost": 100000.0,
+        "total": 500000.0,
+        "date": "2025-12-23 10:15:39"
+    },
+    {
+        "barcode": "8934588543555",
+        "name": "Chai N\u01b0\u1edbc",
+        "amount": 1,
+        "cost": 7.0,
+        "total": 10000.0,
+        "date": "2025-12-23 10:15:39"
+    },
+    {
+        "barcode": "8935049510024",
+        "name": "Nutri Boost",
+        "amount": 10,
+        "cost": 7000.0,
+        "total": 120000.0,
+        "date": "2025-12-23 10:19:27"
+    },
+    {
+        "barcode": "8935049510024",
+        "name": "Nutri Boost",
+        "amount": 20,
+        "cost": 7000.0,
+        "total": 240000.0,
+        "date": "2025-12-23 10:46:55"
+    },
+    {
+        "barcode": "8934588543555",
+        "name": "Chai N\u01b0\u1edbc",
+        "amount": 20,
+        "cost": 7.0,
+        "total": 200000.0,
+        "date": "2025-12-23 10:46:55"
+    },
+    {
+        "barcode": "8935049510024",
+        "name": "Nutri Boost",
+        "amount": 30,
+        "cost": 7000.0,
+        "total": 360000.0,
+        "date": "2025-12-23 10:56:10"
+    },
+    {
+        "barcode": "8934588543555",
+        "name": "Chai N\u01b0\u1edbc",
+        "amount": 30,
+        "cost": 7.0,
+        "total": 300000.0,
+        "date": "2025-12-23 10:56:10"
+    },
+    {
+        "barcode": "301000044997",
+        "name": "Silver Card",
+        "amount": 30,
+        "cost": 100000.0,
+        "total": 15000000.0,
+        "date": "2025-12-23 10:56:10"
+    },
+    {
+        "barcode": "34802403241",
+        "name": "Nguy\u1ec5n Vi\u1ec7t Anh Khoa",
+        "amount": 499,
+        "cost": 100000.0,
+        "total": 249500000.0,
+        "date": "2025-12-23 11:03:10"
+    },
+    {
+        "barcode": "301000044997",
+        "name": "Silver Card",
+        "amount": 250,
+        "cost": 100000.0,
+        "total": 125000000.0,
+        "date": "2025-12-23 11:04:56"
+    },
+    {
+        "barcode": "8935049510024",
+        "name": "Nutri Boost",
+        "amount": 435,
+        "cost": 7000.0,
+        "total": 5220000.0,
+        "date": "2025-12-23 11:05:44"
+    },
+    {
+        "code": "8935049510024",
+        "name": "Nutri Boost",
+        "amount": 9,
+        "cost": 7000.0,
+        "total": 108000.0,
+        "date": "2025-12-23 15:30:30"
+    }
+]

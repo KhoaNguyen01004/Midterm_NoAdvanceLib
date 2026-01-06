@@ -1,0 +1,710 @@
+[
+    {
+        "timestamp": "2025-12-23 11:19:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 8935049510024"
+    },
+    {
+        "timestamp": "2025-12-23 11:22:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 11:22:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 11:23:20",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 8934588543555"
+    },
+    {
+        "timestamp": "2025-12-23 11:24:33",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2025-12-23 11:24:33",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2025-12-23 11:24:42",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 301000044997"
+    },
+    {
+        "timestamp": "2025-12-23 11:25:47",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 11:25:47",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 12:19:14",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 12:19:30",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 12:19:55",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2025-12-23 12:20:23",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 12:20:59",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:20:59",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:32:57",
+        "user": "system",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2025-12-23 12:33:48",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 12:34:27",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:34:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:39:20",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:41:30",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:41:41",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:41:42",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:45:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 12:45:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 12:45:14",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 13:04:41",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:04:53",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:04:53",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:05:40",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:05:52",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:05:52",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:06:06",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:06:06",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:06:09",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: I"
+    },
+    {
+        "timestamp": "2025-12-23 13:31:52",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 13:31:52",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nguy\u1ec5n Vi\u1ec7t Anh Khoa"
+    },
+    {
+        "timestamp": "2025-12-23 13:32:00",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nguy\u1ec5n Vi\u1ec7t Anh Khoa qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 13:48:36",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:49:49",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2025-12-23 13:49:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 13:49:56",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:07:31",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:56",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:56",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nguy\u1ec5n Vi\u1ec7t Anh Khoa"
+    },
+    {
+        "timestamp": "2025-12-23 14:34:02",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nguy\u1ec5n Vi\u1ec7t Anh Khoa qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:34:06",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nguy\u1ec5n Vi\u1ec7t Anh Khoa qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:34:12",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Edited Nguy\u1ec5n Vi\u1ec7t Anh Khoa qty to 1"
+    },
+    {
+        "timestamp": "2025-12-23 14:38:55",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 14:38:55",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:02",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 7"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:04",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:04",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:04",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:05",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:05",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:05",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 1"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:05",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Removed Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:11",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:12",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:12",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 7"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 8"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 9"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 8"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 7"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:18",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:18",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:18",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 1"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:20",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Removed Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 15:05:23",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 15:05:35",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:05:59",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 15:07:42",
+        "user": "system",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2025-12-23 15:21:09",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:21:43",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 15:21:43",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 15:23:55",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:24:43",
+        "user": "system",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2025-12-23 15:26:56",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:28:22",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 0048100002272"
+    },
+    {
+        "timestamp": "2025-12-23 15:28:32",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:28:57",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:10",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 357499"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:11",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:11",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:12",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:24",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:27",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 7"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 8"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 9"
+    },
+    {
+        "timestamp": "2025-12-23 15:30:35",
+        "user": "system",
+        "action": "activity",
+        "details": "Checkout: 9 items, 108,000 VN\u0110 (Order: 20251223153030)"
+    },
+    {
+        "timestamp": "2025-12-23 15:30:36",
+        "user": "system",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2025-12-23 15:31:58",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:33:39",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:33:53",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 16:30:54",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: +"
+    },
+    {
+        "timestamp": "2025-12-23 16:52:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: j"
+    },
+    {
+        "timestamp": "2025-12-23 16:52:59",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    }
+]

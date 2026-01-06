@@ -1,0 +1,10 @@
+{
+    "currency": "VN\u0110",
+    "expiry_warning_days": 7,
+    "low_stock_default": 5,
+    "backup_reminder_days": 7,
+    "last_backup": null,
+    "receipt_header": "INVENTORY SYSTEM",
+    "receipt_footer": "Thank you for your business!",
+    "read_only_mode": false
+}

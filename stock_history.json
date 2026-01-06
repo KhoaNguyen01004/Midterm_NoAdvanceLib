@@ -1,0 +1,58 @@
+{
+    "8935049510024": [
+        {
+            "date": "2025-12-23 11:22:26",
+            "action": "initial_stock",
+            "amount": 100,
+            "reason": "Item added"
+        },
+        {
+            "date": "2025-12-23 12:45:12",
+            "action": "manual_update",
+            "amount": 9,
+            "reason": "Item updated"
+        }
+    ],
+    "8934588543555": [
+        {
+            "date": "2025-12-23 11:24:32",
+            "action": "initial_stock",
+            "amount": 100,
+            "reason": "Item added"
+        }
+    ],
+    "301000044997": [
+        {
+            "date": "2025-12-23 11:25:45",
+            "action": "initial_stock",
+            "amount": 100,
+            "reason": "Item added"
+        }
+    ],
+    "34802403241": [
+        {
+            "date": "2025-12-23 12:20:57",
+            "action": "initial_stock",
+            "amount": 100,
+            "reason": "Item added"
+        },
+        {
+            "date": "2025-12-23 12:34:26",
+            "action": "initial_stock",
+            "amount": 100,
+            "reason": "Item added"
+        },
+        {
+            "date": "2025-12-23 12:41:39",
+            "action": "manual_update",
+            "amount": 9,
+            "reason": "Item updated"
+        },
+        {
+            "date": "2025-12-23 15:21:41",
+            "action": "initial_stock",
+            "amount": 100,
+            "reason": "Item added"
+        }
+    ]
+}

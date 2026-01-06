@@ -1,0 +1,35 @@
+{
+    "8935049510024": {
+        "name": "Nutri Boost",
+        "amount": 0,
+        "cost": 7000.0,
+        "selling_price": 12000.0,
+        "manufactured_date": "2025-10-27",
+        "expiration_date": "2026-05-27",
+        "category": "Beverage",
+        "unit": "Bottle",
+        "low_stock_threshold": 10
+    },
+    "8934588543555": {
+        "name": "Revive Active Pro",
+        "amount": 100,
+        "cost": 4000.0,
+        "selling_price": 9000.0,
+        "manufactured_date": "2025-10-12",
+        "expiration_date": "2026-04-20",
+        "category": "Beverage",
+        "unit": "Bottle",
+        "low_stock_threshold": 10
+    },
+    "301000044997": {
+        "name": "Silver Card",
+        "amount": 100,
+        "cost": 20000.0,
+        "selling_price": 200000.0,
+        "manufactured_date": "2025-12-23",
+        "expiration_date": "2025-12-25",
+        "category": "Card",
+        "unit": "Card",
+        "low_stock_threshold": 10
+    }
+}
