@@ -1,0 +1,1556 @@
+[
+    {
+        "timestamp": "2025-12-23 11:19:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 8935049510024"
+    },
+    {
+        "timestamp": "2025-12-23 11:22:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 11:22:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 11:23:20",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 8934588543555"
+    },
+    {
+        "timestamp": "2025-12-23 11:24:33",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2025-12-23 11:24:33",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2025-12-23 11:24:42",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 301000044997"
+    },
+    {
+        "timestamp": "2025-12-23 11:25:47",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 11:25:47",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 12:19:14",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 12:19:30",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 12:19:55",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2025-12-23 12:20:23",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 12:20:59",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:20:59",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:32:57",
+        "user": "system",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2025-12-23 12:33:48",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 12:34:27",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved/Updated: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:34:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:39:20",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:41:30",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:41:41",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:41:42",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 12:45:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 12:45:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 12:45:14",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 13:04:41",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:04:53",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:04:53",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:05:40",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:05:52",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:05:52",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:06:06",
+        "user": "system",
+        "action": "activity",
+        "details": "Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:06:06",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:06:09",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: I"
+    },
+    {
+        "timestamp": "2025-12-23 13:31:52",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 13:31:52",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nguy\u1ec5n Vi\u1ec7t Anh Khoa"
+    },
+    {
+        "timestamp": "2025-12-23 13:32:00",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nguy\u1ec5n Vi\u1ec7t Anh Khoa qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 13:48:36",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 13:49:49",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2025-12-23 13:49:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 13:49:56",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:07:31",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:56",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 14:33:56",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nguy\u1ec5n Vi\u1ec7t Anh Khoa"
+    },
+    {
+        "timestamp": "2025-12-23 14:34:02",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nguy\u1ec5n Vi\u1ec7t Anh Khoa qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:34:06",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nguy\u1ec5n Vi\u1ec7t Anh Khoa qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:34:12",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Edited Nguy\u1ec5n Vi\u1ec7t Anh Khoa qty to 1"
+    },
+    {
+        "timestamp": "2025-12-23 14:38:55",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 14:38:55",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:02",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:03",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 7"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:04",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:04",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:04",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:05",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:05",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:05",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 1"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:05",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Removed Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:11",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:12",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:12",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 7"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 8"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:13",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 9"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 8"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 7"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:17",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:18",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:18",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 2"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:18",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Decreased Nutri Boost qty to 1"
+    },
+    {
+        "timestamp": "2025-12-23 14:39:20",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Removed Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 15:05:23",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2025-12-23 15:05:35",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:05:59",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 15:07:42",
+        "user": "system",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2025-12-23 15:21:09",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:21:43",
+        "user": "system",
+        "action": "activity",
+        "details": "Saved: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 15:21:43",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nguy\u1ec5n Vi\u1ec7t Anh Khoa (34802403241)"
+    },
+    {
+        "timestamp": "2025-12-23 15:23:55",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:24:43",
+        "user": "system",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2025-12-23 15:26:56",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:28:22",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 0048100002272"
+    },
+    {
+        "timestamp": "2025-12-23 15:28:32",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:28:57",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:10",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 357499"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:11",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:11",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:12",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:24",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Added 1x Nutri Boost"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:27",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 3"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 4"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 5"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 6"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 7"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 8"
+    },
+    {
+        "timestamp": "2025-12-23 15:29:28",
+        "user": "system",
+        "action": "activity",
+        "details": "Cart: Increased Nutri Boost qty to 9"
+    },
+    {
+        "timestamp": "2025-12-23 15:30:35",
+        "user": "system",
+        "action": "activity",
+        "details": "Checkout: 9 items, 108,000 VN\u0110 (Order: 20251223153030)"
+    },
+    {
+        "timestamp": "2025-12-23 15:30:36",
+        "user": "system",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2025-12-23 15:31:58",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2025-12-23 15:33:39",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 15:33:53",
+        "user": "system",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2025-12-23 16:30:54",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: +"
+    },
+    {
+        "timestamp": "2025-12-23 16:52:51",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: j"
+    },
+    {
+        "timestamp": "2025-12-23 16:52:59",
+        "user": "system",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2026-01-07 23:51:17",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2026-01-08 00:04:05",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2026-01-08 00:04:36",
+        "user": "admin",
+        "action": "activity",
+        "details": "Unknown code detected: http://vanlang.vn/"
+    },
+    {
+        "timestamp": "2026-01-08 00:04:49",
+        "user": "admin",
+        "action": "activity",
+        "details": "Unknown code detected: 9786048913441"
+    },
+    {
+        "timestamp": "2026-01-08 00:12:56",
+        "user": "admin",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2026-01-08 00:13:05",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Nutri Boost (8935049510024)"
+    },
+    {
+        "timestamp": "2026-01-08 00:13:20",
+        "user": "admin",
+        "action": "activity",
+        "details": "Unknown code detected: 9786042973441"
+    },
+    {
+        "timestamp": "2026-01-08 00:26:22",
+        "user": "admin",
+        "action": "activity",
+        "details": "Unknown code detected: 9786048913441"
+    },
+    {
+        "timestamp": "2026-01-08 00:36:15",
+        "user": "admin",
+        "action": "activity",
+        "details": "Unknown code detected: 9786048913441"
+    },
+    {
+        "timestamp": "2026-01-08 00:36:59",
+        "user": "admin",
+        "action": "activity",
+        "details": "Saved: T\u1ea1i Sao Ch\u00fang Ta Chia Tay (9786048913441)"
+    },
+    {
+        "timestamp": "2026-01-08 00:37:41",
+        "user": "admin",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2026-01-08 00:43:35",
+        "user": "test",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2026-01-08 01:07:45",
+        "user": "admin",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2026-01-08 01:07:55",
+        "user": "admin",
+        "action": "activity",
+        "details": "User logged out"
+    },
+    {
+        "timestamp": "2026-01-08 01:16:49",
+        "user": "admin",
+        "action": "activity",
+        "details": "User logged out"
+    },
+    {
+        "timestamp": "2026-01-08 01:32:13",
+        "user": "admin",
+        "action": "activity",
+        "details": "User logged out"
+    },
+    {
+        "timestamp": "2026-01-08 01:59:49",
+        "user": "admin",
+        "action": "activity",
+        "details": "Unknown code detected: 34802403241"
+    },
+    {
+        "timestamp": "2026-01-08 02:01:45",
+        "user": "admin",
+        "action": "activity",
+        "details": "Saved: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 02:01:45",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 02:02:18",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 02:02:18",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 02:02:25",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Removed Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 02:02:32",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 10x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 02:02:55",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2026-01-08 02:02:55",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Revive Active Pro"
+    },
+    {
+        "timestamp": "2026-01-08 02:03:03",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Edited Revive Active Pro qty to 20"
+    },
+    {
+        "timestamp": "2026-01-08 02:03:23",
+        "user": "admin",
+        "action": "activity",
+        "details": "Checkout: 30 items, 1,180,000 VN\u0110 (Order: 20260108020321)"
+    },
+    {
+        "timestamp": "2026-01-08 02:04:05",
+        "user": "admin",
+        "action": "activity",
+        "details": "User logged out"
+    },
+    {
+        "timestamp": "2026-01-08 02:04:20",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 02:11:42",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2026-01-08 02:20:13",
+        "user": "admin",
+        "action": "activity",
+        "details": "User logged out"
+    },
+    {
+        "timestamp": "2026-01-08 02:20:28",
+        "user": "test",
+        "action": "activity",
+        "details": "User logged out"
+    },
+    {
+        "timestamp": "2026-01-08 02:26:34",
+        "user": "admin",
+        "action": "activity",
+        "details": "User logged out"
+    },
+    {
+        "timestamp": "2026-01-08 02:27:13",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 02:27:13",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 02:27:27",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2026-01-08 02:27:27",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Revive Active Pro"
+    },
+    {
+        "timestamp": "2026-01-08 02:27:37",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 02:27:37",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 02:27:59",
+        "user": "admin",
+        "action": "activity",
+        "details": "Checkout: 3 items, 209,000 VN\u0110 (Order: 20260108022758)"
+    },
+    {
+        "timestamp": "2026-01-08 02:35:25",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108022758, 209,000 VN\u0110 (Refund: 20260108023519)"
+    },
+    {
+        "timestamp": "2026-01-08 02:40:15",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108022758, 209,000 VN\u0110 (Refund: 20260108024013)"
+    },
+    {
+        "timestamp": "2026-01-08 02:50:07",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108022758, 100,000 VN\u0110 (Refund: 20260108025005)"
+    },
+    {
+        "timestamp": "2026-01-08 02:52:51",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108022758, 109,000 VN\u0110 (Refund: 20260108025250)"
+    },
+    {
+        "timestamp": "2026-01-08 02:53:14",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108020321, 1,000,000 VN\u0110 (Refund: 20260108025313)"
+    },
+    {
+        "timestamp": "2026-01-08 03:00:47",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:05",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:27",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:51",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:51",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:56",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 2"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:56",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 3"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:56",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 4"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:56",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 5"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:57",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 6"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:57",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 7"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:58",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 8"
+    },
+    {
+        "timestamp": "2026-01-08 03:01:59",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 9"
+    },
+    {
+        "timestamp": "2026-01-08 03:02:00",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 10"
+    },
+    {
+        "timestamp": "2026-01-08 03:02:09",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:02:12",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Decreased Student ID Card qty to 10"
+    },
+    {
+        "timestamp": "2026-01-08 03:02:18",
+        "user": "admin",
+        "action": "activity",
+        "details": "Checkout: 10 items, 1,000,000 VN\u0110 (Order: 20260108030216)"
+    },
+    {
+        "timestamp": "2026-01-08 03:05:13",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108030216, 200,000 VN\u0110 (Refund: 20260108030512)"
+    },
+    {
+        "timestamp": "2026-01-08 03:08:37",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108030216, 700,000 VN\u0110 (Refund ID: 20260108030835) - Items: 34802403241:7"
+    },
+    {
+        "timestamp": "2026-01-08 03:10:41",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108030216, 100,000 VN\u0110 (Refund ID: 20260108031039) - Items: 34802403241:1"
+    },
+    {
+        "timestamp": "2026-01-08 03:11:13",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:11:21",
+        "user": "admin",
+        "action": "activity",
+        "details": "Updated: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:11:21",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:11:43",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2026-01-08 03:11:43",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Revive Active Pro"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:22",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:22",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:39",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: T\u1ea1i Sao Ch\u00fang Ta Chia Tay (9786048913441)"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:39",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x T\u1ea1i Sao Ch\u00fang Ta Chia Tay"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:52",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 2"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:52",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 3"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:53",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 4"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:53",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Increased Student ID Card qty to 5"
+    },
+    {
+        "timestamp": "2026-01-08 03:12:56",
+        "user": "admin",
+        "action": "activity",
+        "details": "Checkout: 7 items, 574,000 VN\u0110 (Order: 20260108031255)"
+    },
+    {
+        "timestamp": "2026-01-08 03:16:32",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:16:47",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:16:47",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:16:53",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:16:53",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:17:01",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Revive Active Pro (8934588543555)"
+    },
+    {
+        "timestamp": "2026-01-08 03:17:01",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Revive Active Pro"
+    },
+    {
+        "timestamp": "2026-01-08 03:17:16",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: T\u1ea1i Sao Ch\u00fang Ta Chia Tay (9786048913441)"
+    },
+    {
+        "timestamp": "2026-01-08 03:17:16",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x T\u1ea1i Sao Ch\u00fang Ta Chia Tay"
+    },
+    {
+        "timestamp": "2026-01-08 03:17:43",
+        "user": "test",
+        "action": "activity",
+        "details": "Checkout: 4 items, 374,000 VN\u0110 (Order: 20260108031742)"
+    },
+    {
+        "timestamp": "2026-01-08 03:17:48",
+        "user": "test",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2026-01-08 03:21:07",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:21:19",
+        "user": "admin",
+        "action": "activity",
+        "details": "Updated: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:21:19",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:21:30",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:21:37",
+        "user": "admin",
+        "action": "activity",
+        "details": "Updated: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:21:37",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:21:58",
+        "user": "admin",
+        "action": "activity",
+        "details": "Refund: Order 20260108031742, 65,000 VN\u0110 (Refund ID: 20260108032157) - Items: 9786048913441:1"
+    },
+    {
+        "timestamp": "2026-01-08 03:22:36",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:22:36",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:22:51",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:22:51",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:23:03",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: T\u1ea1i Sao Ch\u00fang Ta Chia Tay (9786048913441)"
+    },
+    {
+        "timestamp": "2026-01-08 03:23:03",
+        "user": "admin",
+        "action": "activity",
+        "details": "Cart: Added 1x T\u1ea1i Sao Ch\u00fang Ta Chia Tay"
+    },
+    {
+        "timestamp": "2026-01-08 03:23:18",
+        "user": "admin",
+        "action": "activity",
+        "details": "Checkout: 3 items, 365,000 VN\u0110 (Order: 20260108032311)"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:08",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:19",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: T\u1ea1i Sao Ch\u00fang Ta Chia Tay (9786048913441)"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:19",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x T\u1ea1i Sao Ch\u00fang Ta Chia Tay"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:28",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:28",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:39",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:39",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:55",
+        "user": "test",
+        "action": "activity",
+        "details": "Checkout: 3 items, 365,000 VN\u0110 (Order: 20260108032549)"
+    },
+    {
+        "timestamp": "2026-01-08 03:25:57",
+        "user": "test",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2026-01-08 03:27:38",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:27:47",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:27:47",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:27:51",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 2"
+    },
+    {
+        "timestamp": "2026-01-08 03:27:51",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 3"
+    },
+    {
+        "timestamp": "2026-01-08 03:27:52",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 4"
+    },
+    {
+        "timestamp": "2026-01-08 03:27:52",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 5"
+    },
+    {
+        "timestamp": "2026-01-08 03:27:58",
+        "user": "test",
+        "action": "activity",
+        "details": "Checkout: 5 items, 1,000,000 VN\u0110 (Order: 20260108032758)"
+    },
+    {
+        "timestamp": "2026-01-08 03:28:01",
+        "user": "test",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2026-01-08 03:30:02",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:30:02",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:30:07",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 2"
+    },
+    {
+        "timestamp": "2026-01-08 03:30:08",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 3"
+    },
+    {
+        "timestamp": "2026-01-08 03:30:08",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 4"
+    },
+    {
+        "timestamp": "2026-01-08 03:30:08",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Increased Silver Card qty to 5"
+    },
+    {
+        "timestamp": "2026-01-08 03:30:14",
+        "user": "test",
+        "action": "activity",
+        "details": "Checkout: 5 items, 1,000,000 VN\u0110 (Order: 20260108033014)"
+    },
+    {
+        "timestamp": "2026-01-08 03:30:19",
+        "user": "test",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2026-01-08 03:32:00",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    },
+    {
+        "timestamp": "2026-01-08 03:32:00",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Student ID Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:32:06",
+        "user": "test",
+        "action": "activity",
+        "details": "Scanned: Silver Card (301000044997)"
+    },
+    {
+        "timestamp": "2026-01-08 03:32:06",
+        "user": "test",
+        "action": "activity",
+        "details": "Cart: Added 1x Silver Card"
+    },
+    {
+        "timestamp": "2026-01-08 03:32:15",
+        "user": "test",
+        "action": "activity",
+        "details": "Checkout: 2 items, 300,000 VN\u0110 (Order: 20260108033213)"
+    },
+    {
+        "timestamp": "2026-01-08 03:32:20",
+        "user": "test",
+        "action": "activity",
+        "details": "Fields cleared"
+    },
+    {
+        "timestamp": "2026-01-08 03:52:17",
+        "user": "test",
+        "action": "activity",
+        "details": "User logged out"
+    },
+    {
+        "timestamp": "2026-01-08 03:52:35",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: T\u00e1\u00ba\u00a1i Sao Ch\u00c3\u00bang Ta Chia Tay (9786048913441)"
+    },
+    {
+        "timestamp": "2026-01-08 03:52:55",
+        "user": "admin",
+        "action": "activity",
+        "details": "Updated: T\u1ea1i Sao Ch\u00fang Ta Chia Tay (9786048913441)"
+    },
+    {
+        "timestamp": "2026-01-08 03:52:55",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: T\u1ea1i Sao Ch\u00fang Ta Chia Tay (9786048913441)"
+    },
+    {
+        "timestamp": "2026-01-08 03:53:17",
+        "user": "admin",
+        "action": "activity",
+        "details": "Scanned: Student ID Card (34802403241)"
+    }
+]

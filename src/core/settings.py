@@ -4,7 +4,7 @@ from datetime import datetime
 
 class Settings:
     def __init__(self):
-        self.settings_file = 'settings.json'
+        self.settings_file = 'data/settings.json'
         self.load_settings()
 
     def load_settings(self):
@@ -28,7 +28,8 @@ class Settings:
             'last_backup': None,
             'receipt_header': 'INVENTORY SYSTEM',
             'receipt_footer': 'Thank you for your business!',
-            'read_only_mode': False
+            'read_only_mode': False,
+            'admin_code': '1412'
         }
 
     def get(self, key, default=None):

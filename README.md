@@ -140,18 +140,23 @@ The executable will be created in the `dist/` directory.
 
 ```
 ├── main.py                 # Application entry point
-├── gui.py                  # Main GUI and user interface
-├── camera.py               # Camera capture functionality
-├── barcode_reader.py       # Barcode detection using PyZbar
-├── qr_reader.py           # QR code detection using OpenCV
-├── inventory.py           # Inventory data management
-├── analytics.py           # Sales analytics and reporting
-├── main.spec              # PyInstaller configuration
-├── inventory.json         # Inventory data storage
-├── sales.json             # Sales transaction records
-├── assets/                # Application assets (icons, etc.)
-├── build/                 # Build artifacts
-└── dist/                  # Distribution files
+├── src/
+│   ├── core/
+│   │   ├── inventory.py    # Inventory data management
+│   │   ├── settings.py     # Application settings
+│   │   ├── auth.py         # User authentication
+│   │   ├── analytics.py    # Sales analytics and reporting
+│   │   └── logger.py       # Activity logging
+│   ├── gui/
+│   │   └── gui.py          # Main GUI and user interface
+│   └── readers/
+│       ├── barcode_reader.py # Barcode detection using PyZbar
+│       ├── qr_reader.py    # QR code detection using OpenCV
+│       └── camera.py       # Camera capture functionality
+├── data/                   # Data files (JSON storage for inventory, sales, etc.)
+├── assets/                 # Application assets (icons, sounds)
+├── build/                  # Build artifacts (PyInstaller)
+└── dist/                   # Distribution files (PyInstaller executables)
 ```
 
 ## Contributing

@@ -53,6 +53,26 @@
             "action": "initial_stock",
             "amount": 100,
             "reason": "Item added"
+        },
+        {
+            "date": "2026-01-08 02:01:43",
+            "action": "initial_stock",
+            "amount": 1000,
+            "reason": "Item added"
+        },
+        {
+            "date": "2026-01-08 03:11:19",
+            "action": "manual_update",
+            "amount": 1000,
+            "reason": "Item updated"
+        }
+    ],
+    "9786048913441": [
+        {
+            "date": "2026-01-08 00:36:57",
+            "action": "initial_stock",
+            "amount": 1000,
+            "reason": "Item added"
         }
     ]
 }

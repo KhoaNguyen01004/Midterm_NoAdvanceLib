@@ -4,11 +4,11 @@ from datetime import datetime, timedelta
 
 class Inventory:
     def __init__(self):
-        self.items_file = 'inventory.json'
-        self.sales_file = 'sales.json'
-        self.orders_file = 'orders.json'
-        self.stock_history_file = 'stock_history.json'
-        self.price_history_file = 'price_history.json'
+        self.items_file = 'data/items.json'
+        self.sales_file = 'data/sales.json'
+        self.orders_file = 'data/orders.json'
+        self.stock_history_file = 'data/stock_history.json'
+        self.price_history_file = 'data/price_history.json'
         self.load_data()
 
     def load_data(self):
@@ -30,6 +30,14 @@ class Inventory:
         else:
             self.orders = []
 
+        # Ensure orders have status and refunded fields
+        for order in self.orders:
+            if 'status' not in order:
+                order['status'] = 'completed'
+            for item in order['items']:
+                if 'refunded' not in item:
+                    item['refunded'] = 0
+
         if os.path.exists(self.stock_history_file):
             with open(self.stock_history_file, 'r') as f:
                 self.stock_history = json.load(f)
@@ -42,6 +50,13 @@ class Inventory:
         else:
             self.price_history = {}
 
+        if os.path.exists('data/refunds.json'):
+            with open('data/refunds.json', 'r') as f:
+                self.refunds = json.load(f)
+        else:
+            self.refunds = []
+        self.refunds_file = 'data/refunds.json'
+
     def save_data(self):
         with open(self.items_file, 'w') as f:
             json.dump(self.items, f, indent=4)
@@ -53,6 +68,8 @@ class Inventory:
             json.dump(self.stock_history, f, indent=4)
         with open(self.price_history_file, 'w') as f:
             json.dump(self.price_history, f, indent=4)
+        with open(self.refunds_file, 'w') as f:
+            json.dump(self.refunds, f, indent=4)
 
     def add_item(self, code, name, amount, cost, selling_price, manufactured_date, expiration_date, category='General', unit='pcs', low_stock_threshold=5):
         # Validate inputs
@@ -66,7 +83,8 @@ class Inventory:
         # Check for valid dates
         try:
             datetime.strptime(manufactured_date, '%Y-%m-%d')
-            datetime.strptime(expiration_date, '%Y-%m-%d')
+            if expiration_date:
+                datetime.strptime(expiration_date, '%Y-%m-%d')
         except ValueError:
             raise ValueError("Invalid date format. Use YYYY-MM-DD")
 
@@ -149,33 +167,124 @@ class Inventory:
         if errors:
             return False, errors
 
-        # Second pass: apply
-        order_id = datetime.now().strftime('%Y%m%d%H%M%S')
-        order_items = []
-        total_order_val = 0
+        # Backup current state for atomicity
+        backup_items = json.dumps(self.items)
+        backup_sales = json.dumps(self.sales)
+        backup_orders = json.dumps(self.orders)
 
-        for code, amount, sale in sales_to_add:
-            self.items[code]['amount'] -= amount
-            self.sales.append(sale)
-            order_items.append({
-                'code': code,
-                'name': sale['name'],
-                'amount': amount,
-                'price': self.items[code]['selling_price'],
-                'total': sale['total']
-            })
-            total_order_val += sale['total']
+        try:
+            # Second pass: apply
+            order_id = datetime.now().strftime('%Y%m%d%H%M%S')
+            order_items = []
+            total_order_val = 0
 
-        new_order = {
-            'order_id': order_id,
-            'date': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
-            'items': order_items,
-            'total': total_order_val
-        }
-        self.orders.append(new_order)
+            for code, amount, sale in sales_to_add:
+                self.items[code]['amount'] -= amount
+                self.sales.append(sale)
+                order_items.append({
+                    'code': code,
+                    'name': sale['name'],
+                    'amount': amount,
+                    'price': self.items[code]['selling_price'],
+                    'total': sale['total']
+                })
+                total_order_val += sale['total']
 
-        self.save_data()
-        return True, order_id
+            new_order = {
+                'order_id': order_id,
+                'date': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+                'items': order_items,
+                'total': total_order_val
+            }
+            self.orders.append(new_order)
+
+            self.save_data()
+            return True, order_id
+        except Exception as e:
+            # Restore on failure
+            self.items = json.loads(backup_items)
+            self.sales = json.loads(backup_sales)
+            self.orders = json.loads(backup_orders)
+            return False, [f"Transaction failed: {str(e)}"]
+
+    def refund_batch(self, order_id, items_to_refund):
+        """
+        items_to_refund: List of tuples (code, amount)
+        Returns: (success, result) - result is refund_id if success, else list of errors
+        """
+        order = next((o for o in self.orders if o['order_id'] == order_id), None)
+        if not order:
+            return False, ["Order not found"]
+
+        if order.get('status', 'completed') == 'refunded':
+            return False, ["Order already fully refunded"]
+
+        errors = []
+        refunds_to_process = []
+
+        # First pass: validate all
+        for code, amount in items_to_refund:
+            if code not in self.items:
+                errors.append(f"Item {code} not found")
+                continue
+            if amount <= 0:
+                errors.append(f"Invalid refund amount for {code}: {amount}")
+                continue
+
+            # Find item in order
+            item = next((i for i in order['items'] if i.get('code') == code or i.get('barcode') == code), None)
+            if not item:
+                errors.append(f"Item {code} not found in order")
+                continue
+            if item['refunded'] + amount > item['amount']:
+                errors.append(f"Refund amount exceeds remaining for {code}: max {item['amount'] - item['refunded']}")
+                continue
+
+            refunds_to_process.append((item, code, amount))
+
+        if errors:
+            return False, errors
+
+        # Backup current state for atomicity
+        backup_items = json.dumps(self.items)
+        backup_orders = json.dumps(self.orders)
+
+        try:
+            # Second pass: apply
+            refund_id = datetime.now().strftime('%Y%m%d%H%M%S')
+            total_refund_val = 0
+
+            for item, code, amount in refunds_to_process:
+                # Increase stock
+                self.items[code]['amount'] += amount
+                item['refunded'] += amount
+                total_refund_val += amount * self.items[code]['selling_price']
+
+            refund_record = {
+                'refund_id': refund_id,
+                'date': datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
+                'order_id': order_id,
+                'items': [{'code': code, 'amount': amount, 'total': amount * self.items[code]['selling_price']} for item, code, amount in refunds_to_process],
+                'total': total_refund_val
+            }
+            # Store refunds in a new file or list
+            self.refunds.append(refund_record)
+
+            # Check if fully refunded
+            if all(i['refunded'] >= i['amount'] for i in order['items']):
+                order['status'] = 'refunded'
+
+            # Save
+            self.save_data()
+            with open(self.refunds_file, 'w') as f:
+                json.dump(self.refunds, f, indent=4)
+
+            return True, refund_id
+        except Exception as e:
+            # Restore on failure
+            self.items = json.loads(backup_items)
+            self.orders = json.loads(backup_orders)
+            return False, [f"Transaction failed: {str(e)}"]
 
     def get_all_orders(self):
         return self.orders
@@ -203,6 +312,14 @@ class Inventory:
         today_sales = self.get_daily_sales(today)
         total_revenue = sum(s['total'] for s in today_sales)
         items_sold = sum(s['amount'] for s in today_sales)
+
+        # Subtract today's refunds
+        today_refunds = [r for r in self.refunds if r['date'].startswith(today)]
+        total_refund_amount = sum(r['total'] for r in today_refunds)
+        refunded_items = sum(item['amount'] for r in today_refunds for item in r['items'])
+        total_revenue -= total_refund_amount
+        items_sold -= refunded_items
+
         return total_revenue, items_sold
 
     def update_item(self, code, name, amount, cost, selling_price, manufactured_date, expiration_date, category='General', unit='pcs', low_stock_threshold=5):
@@ -217,7 +334,8 @@ class Inventory:
         # Check for valid dates
         try:
             datetime.strptime(manufactured_date, '%Y-%m-%d')
-            datetime.strptime(expiration_date, '%Y-%m-%d')
+            if expiration_date:
+                datetime.strptime(expiration_date, '%Y-%m-%d')
         except ValueError:
             raise ValueError("Invalid date format. Use YYYY-MM-DD")
 

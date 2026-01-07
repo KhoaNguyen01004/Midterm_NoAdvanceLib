@@ -1,0 +1,5 @@
+tkcalendar
+opencv-python
+Pillow
+numpy
+matplotlib

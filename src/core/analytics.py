@@ -22,6 +22,11 @@ class Analytics:
             date = self._date_only(sale["date"])
             daily_count[date] += sale["amount"]
 
+        # Subtract refunds
+        for refund in self.inventory.refunds:
+            date = self._date_only(refund["date"])
+            daily_count[date] -= sum(item['amount'] for item in refund['items'])
+
         if not daily_count:
             return None
 
@@ -31,7 +36,7 @@ class Analytics:
         fig = Figure(figsize=(6, 4))
         ax = fig.add_subplot(111)
         ax.bar(dates, quantities, color="#3498db")
-        ax.set_title("Daily Items Sold")
+        ax.set_title("Daily Net Items Sold")
         ax.set_xlabel("Date")
         ax.set_ylabel("Quantity")
         fig.autofmt_xdate()  # Better than manual rotation
@@ -47,6 +52,11 @@ class Analytics:
             date = self._date_only(sale["date"])
             daily_revenue[date] += sale["total"]
 
+        # Subtract refunds
+        for refund in self.inventory.refunds:
+            date = self._date_only(refund["date"])
+            daily_revenue[date] -= refund["total"]
+
         if not daily_revenue:
             return None
 
@@ -56,7 +66,7 @@ class Analytics:
         fig = Figure(figsize=(6, 4))
         ax = fig.add_subplot(111)
         ax.plot(dates, revenue, marker="o", linestyle="-", color="#2ecc71")
-        ax.set_title("Sales Revenue Trend")
+        ax.set_title("Net Sales Revenue Trend")
         ax.set_xlabel("Date")
         ax.set_ylabel("Revenue (VNĐ)")
         fig.autofmt_xdate()
@@ -75,22 +85,28 @@ class Analytics:
             if "cost" in sale:
                 cost_per_item = sale["cost"]
             else:
-                item = self.inventory.get_item(sale["barcode"])
+                code = sale.get("code", sale.get("barcode", ""))
+                item = self.inventory.get_item(code)
                 cost_per_item = item[3] if item else 0
             
             profit = sale["total"] - (cost_per_item * sale["amount"])
             daily_profit[date] += profit
 
+        # Subtract refunds (refunds reduce profit since revenue decreases, cost unchanged)
+        for refund in self.inventory.refunds:
+            date = self._date_only(refund["date"])
+            daily_profit[date] -= refund["total"]
+
         if not daily_profit:
             return None
 
-        dates = sorted(daily_profit)
+        dates = sorted(daily_profit.keys(), key=lambda x: datetime.strptime(x, '%Y-%m-%d'))
         profits = [daily_profit[d] for d in dates]
 
         fig = Figure(figsize=(6, 4))
         ax = fig.add_subplot(111)
         ax.plot(dates, profits, marker="o", linestyle="-", color="#e67e22")
-        ax.set_title("Profit Trend")
+        ax.set_title("Net Profit Trend")
         ax.set_xlabel("Date")
         ax.set_ylabel("Profit (VNĐ)")
         fig.autofmt_xdate()
@@ -102,6 +118,7 @@ class Analytics:
 
     def get_insights(self):
         sales = self.inventory.sales
+        refunds = self.inventory.refunds
 
         if not sales:
             return "No sales data available."
@@ -113,22 +130,41 @@ class Analytics:
             if "cost" in s:
                 cost_per_item = s["cost"]
             else:
-                item = self.inventory.get_item(s["barcode"])
+                code = s.get("code", s.get("barcode", ""))
+                item = self.inventory.get_item(code)
                 cost_per_item = item[3] if item else 0
             total_cost += cost_per_item * s["amount"]
+
+        # Subtract refunds
+        total_refund_amount = sum(r["total"] for r in refunds)
+        total_refunded_items = sum(item["amount"] for r in refunds for item in r["items"])
+        total_revenue -= total_refund_amount
+        total_items -= total_refunded_items
+
         total_profit = total_revenue - total_cost
 
         best_items = defaultdict(int)
         for s in sales:
-            best_items[s["name"]] += s["amount"]
+            code = s.get("code", s.get("barcode", ""))
+            best_items[code] += s["amount"]
 
-        best_seller = max(best_items, key=best_items.get)
+        # Subtract refunded items from best_items
+        for r in refunds:
+            for item in r["items"]:
+                best_items[item["code"]] -= item["amount"]
+
+        if best_items:
+            best_seller_code = max(best_items, key=lambda k: best_items[k])
+            item = self.inventory.get_item(best_seller_code)
+            best_seller = item[1] if item else best_seller_code
+        else:
+            best_seller = "None"
 
         return (
-            f"Total Revenue: {total_revenue:,.0f} VNĐ\n"
+            f"Total Net Revenue: {total_revenue:,.0f} VNĐ\n"
             f"Total Cost: {total_cost:,.0f} VNĐ\n"
-            f"Total Profit: {total_profit:,.0f} VNĐ\n"
-            f"Total Items Sold: {total_items}\n"
+            f"Total Net Profit: {total_profit:,.0f} VNĐ\n"
+            f"Total Net Items Sold: {total_items}\n"
             f"Best Selling Product: {best_seller}"
         )
 
@@ -149,33 +185,35 @@ class Analytics:
         now = datetime.now()
         threshold = now + timedelta(days=days)
         for barcode, item in self.inventory.items.items():
-            try:
-                exp_date = datetime.strptime(item['expiration_date'], '%Y-%m-%d')
-                if now <= exp_date <= threshold:
-                    expiring.append({
-                        'barcode': barcode,
-                        'name': item['name'],
-                        'expiry_date': item['expiration_date'],
-                        'days_left': (exp_date - now).days
-                    })
-            except ValueError:
-                pass
+            if item['expiration_date']:
+                try:
+                    exp_date = datetime.strptime(item['expiration_date'], '%Y-%m-%d')
+                    if now <= exp_date <= threshold:
+                        expiring.append({
+                            'barcode': barcode,
+                            'name': item['name'],
+                            'expiry_date': item['expiration_date'],
+                            'days_left': (exp_date - now).days
+                        })
+                except ValueError:
+                    pass
         return sorted(expiring, key=lambda x: x['days_left'])
 
     def get_expired_items(self):
         expired = []
         now = datetime.now()
         for barcode, item in self.inventory.items.items():
-            try:
-                exp_date = datetime.strptime(item['expiration_date'], '%Y-%m-%d')
-                if exp_date < now:
-                    expired.append({
-                        'barcode': barcode,
-                        'name': item['name'],
-                        'expiry_date': item['expiration_date']
-                    })
-            except ValueError:
-                pass
+            if item['expiration_date']:
+                try:
+                    exp_date = datetime.strptime(item['expiration_date'], '%Y-%m-%d')
+                    if exp_date < now:
+                        expired.append({
+                            'barcode': barcode,
+                            'name': item['name'],
+                            'expiry_date': item['expiration_date']
+                        })
+                except ValueError:
+                    pass
         return expired
 
     def get_popular_items(self, limit=10):

@@ -4,7 +4,7 @@ from datetime import datetime
 
 class Logger:
     def __init__(self):
-        self.log_file = 'activity_log.json'
+        self.log_file = 'data/activity_log.json'
         self.load_logs()
 
     def load_logs(self):

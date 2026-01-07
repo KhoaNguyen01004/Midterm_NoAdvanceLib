@@ -33,13 +33,14 @@ class BarcodeReader:
         barcodes = pyzbar.decode(gray)
 
         for barcode in barcodes:
-            # Extract data as string
-            data = barcode.data.decode("utf-8")
+            if barcode.type != 'QRCODE':
+                # Extract data as string
+                data = barcode.data.decode("utf-8")
 
-            # Get bounding box points
-            # PyZbar provides 'polygon' points [(x,y), (x,y), (x,y), (x,y)]
-            if barcode.polygon:
-                pts = np.array(barcode.polygon, dtype=np.int32)
-                return data, pts
+                # Get bounding box points
+                # PyZbar provides 'polygon' points [(x,y), (x,y), (x,y), (x,y)]
+                if barcode.polygon:
+                    pts = np.array(barcode.polygon, dtype=np.int32)
+                    return data, pts
 
         return None, None
